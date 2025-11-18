@@ -1,0 +1,537 @@
+Using device: cpu
+Starting with 10 Population:
+[Arch(conv=2, acc=0.0000), Arch(conv=3, acc=0.0000), Arch(conv=2, acc=0.0000), Arch(conv=1, acc=0.0000), Arch(conv=3, acc=0.0000), Arch(conv=2, acc=0.0000), Arch(conv=4, acc=0.0000), Arch(conv=1, acc=0.0000), Arch(conv=4, acc=0.0000), Arch(conv=2, acc=0.0000)]
+
+
+============================================================
+Generation 1/5
+============================================================
+Evaluating architecture 1/10... 
+=== Q2B FITNESS LOG ===
+Accuracy: 0.611
+Conv params: 0
+FC params: 0
+Penalty: 0.0
+Final Fitness: 0.611
+=======================
+
+Fitness: 0.6110, Accuracy: 0.6110
+Evaluating architecture 2/10... 
+=== Q2B FITNESS LOG ===
+Accuracy: 0.659
+Conv params: 0
+FC params: 0
+Penalty: 0.0
+Final Fitness: 0.659
+=======================
+
+Fitness: 0.6590, Accuracy: 0.6590
+Evaluating architecture 3/10... 
+=== Q2B FITNESS LOG ===
+Accuracy: 0.606
+Conv params: 0
+FC params: 0
+Penalty: 0.0
+Final Fitness: 0.606
+=======================
+
+Fitness: 0.6060, Accuracy: 0.6060
+Evaluating architecture 4/10... 
+=== Q2B FITNESS LOG ===
+Accuracy: 0.558
+Conv params: 0
+FC params: 0
+Penalty: 0.0
+Final Fitness: 0.558
+=======================
+
+Fitness: 0.5580, Accuracy: 0.5580
+Evaluating architecture 5/10... 
+=== Q2B FITNESS LOG ===
+Accuracy: 0.594
+Conv params: 0
+FC params: 0
+Penalty: 0.0
+Final Fitness: 0.594
+=======================
+
+Fitness: 0.5940, Accuracy: 0.5940
+Evaluating architecture 6/10... 
+=== Q2B FITNESS LOG ===
+Accuracy: 0.568
+Conv params: 0
+FC params: 0
+Penalty: 0.0
+Final Fitness: 0.568
+=======================
+
+Fitness: 0.5680, Accuracy: 0.5680
+Evaluating architecture 7/10... 
+=== Q2B FITNESS LOG ===
+Accuracy: 0.659
+Conv params: 0
+FC params: 0
+Penalty: 0.0
+Final Fitness: 0.659
+=======================
+
+Fitness: 0.6590, Accuracy: 0.6590
+Evaluating architecture 8/10... 
+=== Q2B FITNESS LOG ===
+Accuracy: 0.574
+Conv params: 0
+FC params: 0
+Penalty: 0.0
+Final Fitness: 0.574
+=======================
+
+Fitness: 0.5740, Accuracy: 0.5740
+Evaluating architecture 9/10... 
+=== Q2B FITNESS LOG ===
+Accuracy: 0.668
+Conv params: 0
+FC params: 0
+Penalty: 0.0
+Final Fitness: 0.668
+=======================
+
+Fitness: 0.6680, Accuracy: 0.6680
+Evaluating architecture 10/10... 
+=== Q2B FITNESS LOG ===
+Accuracy: 0.495
+Conv params: 0
+FC params: 0
+Penalty: 0.0
+Final Fitness: 0.495
+=======================
+
+Fitness: 0.4950, Accuracy: 0.4950
+
+Sorting population in terms of fitness score (high -> low) ...
+Best in generation: Arch(conv=4, acc=0.6680)
+
+Best overall: Arch(conv=4, acc=0.6680)
+
+Performing Roulette-Wheel selection of total population: 10 ...
+
+=== Q1A SELECTION LOG ===
+Fitness Scores: [0.668, 0.659, 0.659, 0.611, 0.606, 0.594, 0.574, 0.568, 0.558, 0.495]
+Relative Fitness: [0.11148197596795728, 0.10997997329773031, 0.10997997329773031, 0.10196929238985314, 0.10113484646194926, 0.09913217623497997, 0.09579439252336448, 0.09479305740987982, 0.0931241655540721, 0.08261014686248332]
+Cumulative Probabilities: [0.11148197596795728, 0.22146194926568757, 0.33144192256341787, 0.433411214953271, 0.5345460614152202, 0.6336782376502001, 0.7294726301735647, 0.8242656875834445, 0.9173898531375166, 1.0]
+Selected Count: 10
+=========================
+
+Performing Crossover & Mutation ...
+Elitism: Keeping top 2 architectures in next generation.
+Next Generation: [Arch(conv=4, acc=0.6680), Arch(conv=3, acc=0.6590), Arch(conv=2, acc=0.0000), Arch(conv=2, acc=0.0000), Arch(conv=1, acc=0.0000), Arch(conv=2, acc=0.0000), Arch(conv=2, acc=0.6060), Arch(conv=3, acc=0.5940), Arch(conv=3, acc=0.0000), Arch(conv=2, acc=0.0000)]
+
+============================================================
+Generation 2/5
+============================================================
+Evaluating architecture 1/10... 
+=== Q2B FITNESS LOG ===
+Accuracy: 0.682
+Conv params: 0
+FC params: 0
+Penalty: 0.0
+Final Fitness: 0.682
+=======================
+
+Fitness: 0.6820, Accuracy: 0.6820
+Evaluating architecture 2/10... 
+=== Q2B FITNESS LOG ===
+Accuracy: 0.635
+Conv params: 0
+FC params: 0
+Penalty: 0.0
+Final Fitness: 0.635
+=======================
+
+Fitness: 0.6350, Accuracy: 0.6350
+Evaluating architecture 3/10... 
+=== Q2B FITNESS LOG ===
+Accuracy: 0.559
+Conv params: 0
+FC params: 0
+Penalty: 0.0
+Final Fitness: 0.559
+=======================
+
+Fitness: 0.5590, Accuracy: 0.5590
+Evaluating architecture 4/10... 
+=== Q2B FITNESS LOG ===
+Accuracy: 0.356
+Conv params: 0
+FC params: 0
+Penalty: 0.0
+Final Fitness: 0.356
+=======================
+
+Fitness: 0.3560, Accuracy: 0.3560
+Evaluating architecture 5/10... 
+=== Q2B FITNESS LOG ===
+Accuracy: 0.5
+Conv params: 0
+FC params: 0
+Penalty: 0.0
+Final Fitness: 0.5
+=======================
+
+Fitness: 0.5000, Accuracy: 0.5000
+Evaluating architecture 6/10... 
+=== Q2B FITNESS LOG ===
+Accuracy: 0.581
+Conv params: 0
+FC params: 0
+Penalty: 0.0
+Final Fitness: 0.581
+=======================
+
+Fitness: 0.5810, Accuracy: 0.5810
+Evaluating architecture 7/10... 
+=== Q2B FITNESS LOG ===
+Accuracy: 0.606
+Conv params: 0
+FC params: 0
+Penalty: 0.0
+Final Fitness: 0.606
+=======================
+
+Fitness: 0.6060, Accuracy: 0.6060
+Evaluating architecture 8/10... 
+=== Q2B FITNESS LOG ===
+Accuracy: 0.598
+Conv params: 0
+FC params: 0
+Penalty: 0.0
+Final Fitness: 0.598
+=======================
+
+Fitness: 0.5980, Accuracy: 0.5980
+Evaluating architecture 9/10... 
+=== Q2B FITNESS LOG ===
+Accuracy: 0.666
+Conv params: 0
+FC params: 0
+Penalty: 0.0
+Final Fitness: 0.666
+=======================
+
+Fitness: 0.6660, Accuracy: 0.6660
+Evaluating architecture 10/10... 
+=== Q2B FITNESS LOG ===
+Accuracy: 0.599
+Conv params: 0
+FC params: 0
+Penalty: 0.0
+Final Fitness: 0.599
+=======================
+
+Fitness: 0.5990, Accuracy: 0.5990
+
+Sorting population in terms of fitness score (high -> low) ...
+Best in generation: Arch(conv=4, acc=0.6820)
+
+Best overall: Arch(conv=4, acc=0.6820)
+
+Performing Roulette-Wheel selection of total population: 10 ...
+
+=== Q1A SELECTION LOG ===
+Fitness Scores: [0.682, 0.666, 0.635, 0.606, 0.599, 0.598, 0.581, 0.559, 0.5, 0.356]
+Relative Fitness: [0.11795226565202353, 0.11518505707367693, 0.1098235904531304, 0.1048080249048772, 0.10359737115185057, 0.10342442061570391, 0.10048426150121065, 0.0966793497059841, 0.08647526807333103, 0.061570390868211686]
+Cumulative Probabilities: [0.11795226565202353, 0.23313732272570048, 0.3429609131788309, 0.4477689380837081, 0.5513663092355586, 0.6547907298512625, 0.7552749913524732, 0.8519543410584574, 0.9384296091317884, 1.0]
+Selected Count: 10
+=========================
+
+Performing Crossover & Mutation ...
+Elitism: Keeping top 2 architectures in next generation.
+Next Generation: [Arch(conv=4, acc=0.6820), Arch(conv=3, acc=0.6660), Arch(conv=4, acc=0.0000), Arch(conv=2, acc=0.6060), Arch(conv=3, acc=0.0000), Arch(conv=2, acc=0.0000), Arch(conv=2, acc=0.0000), Arch(conv=2, acc=0.5990), Arch(conv=3, acc=0.0000), Arch(conv=3, acc=0.0000)]
+
+============================================================
+Generation 3/5
+============================================================
+Evaluating architecture 1/10... 
+=== Q2B FITNESS LOG ===
+Accuracy: 0.666
+Conv params: 0
+FC params: 0
+Penalty: 0.0
+Final Fitness: 0.666
+=======================
+
+Fitness: 0.6660, Accuracy: 0.6660
+Evaluating architecture 2/10... 
+=== Q2B FITNESS LOG ===
+Accuracy: 0.664
+Conv params: 0
+FC params: 0
+Penalty: 0.0
+Final Fitness: 0.664
+=======================
+
+Fitness: 0.6640, Accuracy: 0.6640
+Evaluating architecture 3/10... 
+=== Q2B FITNESS LOG ===
+Accuracy: 0.652
+Conv params: 0
+FC params: 0
+Penalty: 0.0
+Final Fitness: 0.652
+=======================
+
+Fitness: 0.6520, Accuracy: 0.6520
+Evaluating architecture 4/10... 
+=== Q2B FITNESS LOG ===
+Accuracy: 0.586
+Conv params: 0
+FC params: 0
+Penalty: 0.0
+Final Fitness: 0.586
+=======================
+
+Fitness: 0.5860, Accuracy: 0.5860
+Evaluating architecture 5/10... 
+=== Q2B FITNESS LOG ===
+Accuracy: 0.589
+Conv params: 0
+FC params: 0
+Penalty: 0.0
+Final Fitness: 0.589
+=======================
+
+Fitness: 0.5890, Accuracy: 0.5890
+Evaluating architecture 6/10... 
+=== Q2B FITNESS LOG ===
+Accuracy: 0.589
+Conv params: 0
+FC params: 0
+Penalty: 0.0
+Final Fitness: 0.589
+=======================
+
+Fitness: 0.5890, Accuracy: 0.5890
+Evaluating architecture 7/10... 
+=== Q2B FITNESS LOG ===
+Accuracy: 0.592
+Conv params: 0
+FC params: 0
+Penalty: 0.0
+Final Fitness: 0.592
+=======================
+
+Fitness: 0.5920, Accuracy: 0.5920
+Evaluating architecture 8/10... 
+=== Q2B FITNESS LOG ===
+Accuracy: 0.59
+Conv params: 0
+FC params: 0
+Penalty: 0.0
+Final Fitness: 0.59
+=======================
+
+Fitness: 0.5900, Accuracy: 0.5900
+Evaluating architecture 9/10... 
+=== Q2B FITNESS LOG ===
+Accuracy: 0.591
+Conv params: 0
+FC params: 0
+Penalty: 0.0
+Final Fitness: 0.591
+=======================
+
+Fitness: 0.5910, Accuracy: 0.5910
+Evaluating architecture 10/10... 
+=== Q2B FITNESS LOG ===
+Accuracy: 0.658
+Conv params: 0
+FC params: 0
+Penalty: 0.0
+Final Fitness: 0.658
+=======================
+
+Fitness: 0.6580, Accuracy: 0.6580
+
+Sorting population in terms of fitness score (high -> low) ...
+Best in generation: Arch(conv=4, acc=0.6660)
+
+Best overall: Arch(conv=4, acc=0.6820)
+
+Performing Roulette-Wheel selection of total population: 10 ...
+
+=== Q1A SELECTION LOG ===
+Fitness Scores: [0.666, 0.664, 0.658, 0.652, 0.592, 0.591, 0.59, 0.589, 0.589, 0.586]
+Relative Fitness: [0.10781932977173386, 0.10749554800064758, 0.10652420268738871, 0.10555285737412985, 0.0958394042415412, 0.09567751335599806, 0.09551562247045492, 0.09535373158491177, 0.09535373158491177, 0.09486805892828234]
+Cumulative Probabilities: [0.10781932977173386, 0.21531487777238145, 0.32183908045977017, 0.4273919378339, 0.5232313420754412, 0.6189088554314393, 0.7144244779018942, 0.809778209486806, 0.9051319410717178, 1.0000000000000002]
+Selected Count: 10
+=========================
+
+Performing Crossover & Mutation ...
+Elitism: Keeping top 2 architectures in next generation.
+Next Generation: [Arch(conv=4, acc=0.6660), Arch(conv=3, acc=0.6640), Arch(conv=4, acc=0.0000), Arch(conv=4, acc=0.0000), Arch(conv=2, acc=0.0000), Arch(conv=2, acc=0.0000), Arch(conv=2, acc=0.0000), Arch(conv=2, acc=0.0000), Arch(conv=3, acc=0.0000), Arch(conv=4, acc=0.0000)]
+
+============================================================
+Generation 4/5
+============================================================
+Evaluating architecture 1/10... 
+=== Q2B FITNESS LOG ===
+Accuracy: 0.67
+Conv params: 0
+FC params: 0
+Penalty: 0.0
+Final Fitness: 0.67
+=======================
+
+Fitness: 0.6700, Accuracy: 0.6700
+Evaluating architecture 2/10... 
+=== Q2B FITNESS LOG ===
+Accuracy: 0.648
+Conv params: 0
+FC params: 0
+Penalty: 0.0
+Final Fitness: 0.648
+=======================
+
+Fitness: 0.6480, Accuracy: 0.6480
+Evaluating architecture 3/10... 
+=== Q2B FITNESS LOG ===
+Accuracy: 0.651
+Conv params: 0
+FC params: 0
+Penalty: 0.0
+Final Fitness: 0.651
+=======================
+
+Fitness: 0.6510, Accuracy: 0.6510
+Evaluating architecture 4/10... 
+=== Q2B FITNESS LOG ===
+Accuracy: 0.657
+Conv params: 0
+FC params: 0
+Penalty: 0.0
+Final Fitness: 0.657
+=======================
+
+Fitness: 0.6570, Accuracy: 0.6570
+Evaluating architecture 5/10... 
+=== Q2B FITNESS LOG ===
+Accuracy: 0.606
+Conv params: 0
+FC params: 0
+Penalty: 0.0
+Final Fitness: 0.606
+=======================
+
+Fitness: 0.6060, Accuracy: 0.6060
+Evaluating architecture 6/10... 
+=== Q2B FITNESS LOG ===
+Accuracy: 0.574
+Conv params: 0
+FC params: 0
+Penalty: 0.0
+Final Fitness: 0.574
+=======================
+
+Fitness: 0.5740, Accuracy: 0.5740
+Evaluating architecture 7/10... 
+=== Q2B FITNESS LOG ===
+Accuracy: 0.593
+Conv params: 0
+FC params: 0
+Penalty: 0.0
+Final Fitness: 0.593
+=======================
+
+Fitness: 0.5930, Accuracy: 0.5930
+Evaluating architecture 8/10... 
+=== Q2B FITNESS LOG ===
+Accuracy: 0.579
+Conv params: 0
+FC params: 0
+Penalty: 0.0
+Final Fitness: 0.579
+=======================
+
+Fitness: 0.5790, Accuracy: 0.5790
+Evaluating architecture 9/10... 
+=== Q2B FITNESS LOG ===
+Accuracy: 0.655
+Conv params: 0
+FC params: 0
+Penalty: 0.0
+Final Fitness: 0.655
+=======================
+
+Fitness: 0.6550, Accuracy: 0.6550
+Evaluating architecture 10/10... 
+=== Q2B FITNESS LOG ===
+Accuracy: 0.66
+Conv params: 0
+FC params: 0
+Penalty: 0.0
+Final Fitness: 0.66
+=======================
+
+Fitness: 0.6600, Accuracy: 0.6600
+
+Sorting population in terms of fitness score (high -> low) ...
+Best in generation: Arch(conv=4, acc=0.6700)
+
+Best overall: Arch(conv=4, acc=0.6820)
+
+Performing Roulette-Wheel selection of total population: 10 ...
+
+=== Q1A SELECTION LOG ===
+Fitness Scores: [0.67, 0.66, 0.657, 0.655, 0.651, 0.648, 0.606, 0.593, 0.579, 0.574]
+Relative Fitness: [0.10646750357540125, 0.10487843635785794, 0.10440171619259495, 0.10408390274908629, 0.10344827586206896, 0.10297155569680598, 0.0962974733831241, 0.09423168600031781, 0.09200699189575719, 0.09121245828698553]
+Cumulative Probabilities: [0.10646750357540125, 0.21134593993325917, 0.3157476561258541, 0.4198315588749404, 0.5232798347370093, 0.6262513904338153, 0.7225488638169394, 0.8167805498172572, 0.9087875417130145, 1.0]
+Selected Count: 10
+=========================
+
+Performing Crossover & Mutation ...
+Elitism: Keeping top 2 architectures in next generation.
+Next Generation: [Arch(conv=4, acc=0.6700), Arch(conv=4, acc=0.6600), Arch(conv=4, acc=0.0000), Arch(conv=3, acc=0.0000), Arch(conv=4, acc=0.0000), Arch(conv=3, acc=0.0000), Arch(conv=4, acc=0.0000), Arch(conv=3, acc=0.0000), Arch(conv=3, acc=0.6480), Arch(conv=4, acc=0.6700)]
+
+============================================================
+Generation 5/5
+============================================================
+Evaluating architecture 1/10... 
+=== Q2B FITNESS LOG ===
+Accuracy: 0.683
+Conv params: 0
+FC params: 0
+Penalty: 0.0
+Final Fitness: 0.683
+=======================
+
+Fitness: 0.6830, Accuracy: 0.6830
+Evaluating architecture 2/10... 
+=== Q2B FITNESS LOG ===
+Accuracy: 0.659
+Conv params: 0
+FC params: 0
+Penalty: 0.0
+Final Fitness: 0.659
+=======================
+
+Fitness: 0.6590, Accuracy: 0.6590
+Evaluating architecture 3/10... 
+=== Q2B FITNESS LOG ===
+Accuracy: 0.634
+Conv params: 0
+FC params: 0
+Penalty: 0.0
+Final Fitness: 0.634
+=======================
+
+Fitness: 0.6340, Accuracy: 0.6340
+Evaluating architecture 4/10... 
+=== Q2B FITNESS LOG ===
+Accuracy: 0.638
+Conv params: 0
+FC params: 0
+Penalty: 0.0
+Final Fitness: 0.638
+=======================
+
+Fitness: 0.6380, Accuracy: 0.6380
+Evaluating architecture 5/10... 

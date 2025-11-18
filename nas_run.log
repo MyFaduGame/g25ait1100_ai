@@ -1,0 +1,25 @@
+Using device: cpu
+Starting with 10 Population:
+[Arch(conv=3, acc=0.0000), Arch(conv=3, acc=0.0000), Arch(conv=3, acc=0.0000), Arch(conv=4, acc=0.0000), Arch(conv=3, acc=0.0000), Arch(conv=1, acc=0.0000), Arch(conv=4, acc=0.0000), Arch(conv=4, acc=0.0000), Arch(conv=4, acc=0.0000), Arch(conv=3, acc=0.0000)]
+
+
+============================================================
+Generation 1/5
+============================================================
+Evaluating architecture 1/10... Fitness: 0.6253, Accuracy: 0.6290
+Evaluating architecture 2/10... Fitness: 0.6047, Accuracy: 0.6080
+Evaluating architecture 3/10... Fitness: 0.6109, Accuracy: 0.6140
+Evaluating architecture 4/10... Fitness: 0.6054, Accuracy: 0.6180
+Evaluating architecture 5/10... Fitness: 0.6523, Accuracy: 0.6570
+Evaluating architecture 6/10... Fitness: 0.4609, Accuracy: 0.5030
+Evaluating architecture 7/10... Fitness: 0.6466, Accuracy: 0.6580
+Evaluating architecture 8/10... Fitness: 0.6133, Accuracy: 0.6350
+Evaluating architecture 9/10... Fitness: 0.6555, Accuracy: 0.6590
+Evaluating architecture 10/10... Fitness: 0.6349, Accuracy: 0.6600
+
+Sorting population in terms of fitness score (high -> low) ...
+Best in generation: Arch(conv=4, acc=0.6590)
+
+Best overall: Arch(conv=4, acc=0.6590)
+
+Performing tournament selection of total population: 10 ...
